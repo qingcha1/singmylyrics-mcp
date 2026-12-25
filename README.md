@@ -6,6 +6,11 @@ A free, read-only remote [MCP](https://modelcontextprotocol.io) server for [Sing
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Website](https://img.shields.io/badge/site-singmylyrics.com-orange)](https://singmylyrics.com)
 
+[
+MCPMAILS.COM
+Listed on MCPMails
+](https://mcpmails.com/directory/singmylyrics)
+
 **中文简介：** SingMyLyrics 是把歌词变成歌曲的 AI 网站。这个 MCP 服务让 AI 助手可以检索社区公开歌曲、读取歌词、查看曲风、获取写词建议，并生成带预填歌词的网站链接。只读，不生成歌曲，不花积分，不暴露用户信息。
 
 ## Remote URL
