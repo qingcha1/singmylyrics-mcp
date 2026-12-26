@@ -1,15 +1,15 @@
 # SingMyLyrics MCP Server
 
+[
+MCPMAILS.COM
+Listed on MCPMails
+](https://mcpmails.com/directory/singmylyrics)
+
 A free, read-only remote [MCP](https://modelcontextprotocol.io) server for [SingMyLyrics](https://singmylyrics.com), the AI lyrics-to-song generator. Your assistant can browse public AI-generated songs, read their lyrics, list supported styles, get lyric-writing tips, and build a pre-filled link to the song generator. It never generates a song and never spends credits.
 
 [![MCP](https://img.shields.io/badge/MCP-streamable--http-blue)](https://singmylyrics.com/mcp-server)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Website](https://img.shields.io/badge/site-singmylyrics.com-orange)](https://singmylyrics.com)
-
-[
-MCPMAILS.COM
-Listed on MCPMails
-](https://mcpmails.com/directory/singmylyrics)
 
 **中文简介：** SingMyLyrics 是把歌词变成歌曲的 AI 网站。这个 MCP 服务让 AI 助手可以检索社区公开歌曲、读取歌词、查看曲风、获取写词建议，并生成带预填歌词的网站链接。只读，不生成歌曲，不花积分，不暴露用户信息。
 
