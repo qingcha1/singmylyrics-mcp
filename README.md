@@ -1,9 +1,6 @@
 # SingMyLyrics MCP Server
 
-[
-MCPMAILS.COM
-Listed on MCPMails
-](https://mcpmails.com/directory/singmylyrics)
+[![Listed on MCPMails](https://mcpmails.com/directory/badge/singmylyrics.svg)](https://mcpmails.com/directory/singmylyrics)
 
 A free, read-only remote [MCP](https://modelcontextprotocol.io) server for [SingMyLyrics](https://singmylyrics.com), the AI lyrics-to-song generator. Your assistant can browse public AI-generated songs, read their lyrics, list supported styles, get lyric-writing tips, and build a pre-filled link to the song generator. It never generates a song and never spends credits.
 
